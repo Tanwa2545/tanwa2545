@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning **Machine Learning and Deep Learning**
 
-- 📫 How to reach me **wongtosupakit@gmail.com**
+- 📫 How to reach me **supakit.wongt@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
